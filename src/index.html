@@ -1,9 +1,35 @@
 <!DOCTYPE html>
-<html>
-<head><title>Proyecto Git</title></head>
-<style>body { background: #00ff66; }</style>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Git - Roman</title>
+    <style>
+        /* Fondo de la rama feat-css */
+        body { background: #00ff66; }
+
+        /* Estilo de la rama feat-css-btn */
+        .btn-custom {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'Segoe UI', sans-serif;
+            transition: background 0.3s ease;
+            margin-top: 10px;
+        }
+        .btn-custom:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
 <body>
     <h1>Hola Mundo</h1>
+    
     <button onclick="alert('Hola!')">Saludar</button>
+
+    <button class="btn-custom">Botón CSS</button>
+
 </body>
 </html>
